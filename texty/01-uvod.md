@@ -1,5 +1,5 @@
 # Tady je čas i místo *na to, co v tobě čeká.*
 
-Provázím ženy, které cítí, že se něco chce hnout — ale ještě to nemá jméno.
+Nemusíš přijít s cílem ani vědět, na co se ptát. A odpovědi budou tvoje, ne moje.
 
 **[Domluvit nezávaznou konzultaci](#kontakt)**
