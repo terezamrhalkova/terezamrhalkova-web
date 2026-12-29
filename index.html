@@ -25,8 +25,8 @@ description: "Nemusíš přijít s cílem ani vědět, na co se ptát. A odpově
 </div></section>
 
 <section class="omne" id="o-mne"><div class="in">
-<div>{% capture t %}{% include_relative texty/03-o-mne.md %}{% endcapture %}{% include text.html %}{{ t }}</div>
 <img class="foto" src="tereza.jpg" width="886" height="886" alt="Tereza Mrhálková">
+<div>{% capture t %}{% include_relative texty/03-o-mne.md %}{% endcapture %}{% include text.html %}{{ t }}</div>
 <div class="praxe">{% capture t %}{% include_relative texty/04-vzdelani-a-praxe.md %}{% endcapture %}{% include text.html %}{{ t }}</div>
 <div class="jinde">{% capture t %}{% include_relative texty/05-kde-me-potkas.md %}{% endcapture %}{% include text.html %}{% assign casti = t | split: '<h4' %}{{ casti[0] }}
 <div>{% for cast in casti offset:1 %}<div class="karta"><h4{{ cast }}</div>{% endfor %}</div></div>

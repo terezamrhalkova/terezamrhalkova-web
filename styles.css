@@ -33,11 +33,11 @@ h1 em{display:block;font-weight:400}
 .najdes .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px)}.najdes .levy p{font-size:clamp(20px,2.2vw,24px);line-height:1.5}.najdes .levy .sama{font-style:italic;font-size:clamp(24px,3vw,32px);line-height:1.3;color:var(--modr);margin:0}
 .honey{list-style:none;padding:0;margin:0}.honey li{position:relative;padding:0 0 24px 28px}.honey li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--med)}.honey li:last-child{padding-bottom:0}
 @media(max-width:760px){.najdes .in{grid-template-columns:minmax(0,1fr)}}
-.omne{background:var(--mlha)}.omne .in{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(32px,6vw,88px);align-items:start}
+.omne{background:var(--mlha)}.omne .in{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(32px,6vw,88px);align-items:start}
 .foto{border-radius:16px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:48% 50%}
 .praxe{border-top:1px solid var(--salvej);margin-top:48px;padding-top:36px;grid-column:1/-1}.praxe h3{margin-bottom:24px}.praxe .honey{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px}.praxe .honey li{padding-bottom:0}
 .jinde{grid-column:1/-1}.jinde h3{margin-bottom:20px}.jinde>div{display:grid;grid-template-columns:1fr 1fr;gap:20px}.jinde p{margin:0}.jinde .karta{background:var(--papir);border-radius:16px;padding:26px 28px}.jinde h4{font-size:20px;line-height:1.65;margin:0 0 6px}
-@media(max-width:760px){.omne .in,.jinde>div,.praxe .honey{grid-template-columns:minmax(0,1fr)}.foto{aspect-ratio:1;order:-1;max-width:420px}.praxe{margin-top:0}}
+@media(max-width:760px){.omne .in,.jinde>div,.praxe .honey{grid-template-columns:minmax(0,1fr)}.foto{aspect-ratio:1;max-width:420px}.praxe{margin-top:0}}
 blockquote{margin:0}blockquote p{font-style:italic;font-size:clamp(28px,4.2vw,46px);line-height:1.25;max-width:20em;margin:clamp(36px,5vw,60px) 0;color:var(--modr);text-wrap:balance}
 .kroky{list-style:none;padding:0;margin:40px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:k}
 .kroky li{counter-increment:k;background:var(--mlha);border-radius:16px;padding:32px 28px}.kroky li::before{content:counter(k);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--med);color:var(--kakao);font-weight:700;margin-bottom:22px}.kroky p{margin:0;font-size:17px}.kroky li:first-child{background:var(--modr);color:var(--papir)}
