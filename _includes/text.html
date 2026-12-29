@@ -1,0 +1,7 @@
+{%- comment -%} Převede text sekce na HTML: tučný odkaz = tlačítko, jednopísmenné předložky nezůstanou na konci řádku. {%- endcomment -%}
+{%- assign t = t | markdownify | replace: '<p><strong><a ', '<p class="tlacitko"><a class="btn" ' | replace: '</a></strong>', '</a>' | replace: '<ul>', '<ul class="honey">' -%}
+{%- assign pismena = "k,s,v,z,o,u,a,i,K,S,V,Z,O,U,A,I" | split: "," -%}
+{%- for p in pismena -%}
+{%- assign hledat = " " | append: p | append: " " -%}{%- assign dat = " " | append: p | append: "&nbsp;" -%}{%- assign t = t | replace: hledat, dat -%}
+{%- assign hledat = ">" | append: p | append: " " -%}{%- assign dat = ">" | append: p | append: "&nbsp;" -%}{%- assign t = t | replace: hledat, dat -%}
+{%- endfor -%}

@@ -1,0 +1,6 @@
+# Nastavení webu. Texty jsou ve složce texty.
+exclude: [texty, README.md]
+markdown: kramdown
+kramdown:
+  auto_ids: false
+  smart_quotes: sbquo,lsquo,bdquo,ldquo

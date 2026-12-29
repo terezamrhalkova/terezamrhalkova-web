@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="Tereza Mrhálková · koučink">
+<meta property="og:description" content="Tady je čas i místo na to, co v tobě čeká.">
+<meta property="og:url" content="https://terezamrhalkova.github.io/terezamrhalkova-web/">
+<meta property="og:image" content="https://terezamrhalkova.github.io/terezamrhalkova-web/nahled.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+{% include hlavicka.html %}
+<main id="top">
+{{ content }}
+</main>
+{% include paticka.html %}
+</body>
+</html>
