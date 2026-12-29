@@ -1,5 +1,5 @@
 # Tady je čas i místo *na to, co v tobě čeká.*
 
-Nemusíš přijít s cílem ani vědět, na co se ptát. A odpovědi budou tvoje, ne moje.
+Provázím ženy, které cítí, že potřebují mít v životě něco jinak, ale ještě nevědí co. Spolu hledáme cestu, kudy se vydat, a tvoříme prostor, kde se mohou objevit otázky a časem i odpovědi.
 
 **[Domluvit nezávaznou konzultaci](#kontakt)**
