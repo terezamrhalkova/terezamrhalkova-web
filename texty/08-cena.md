@@ -1,4 +1,4 @@
-### 60 minut · 800 Kč
+### 60 minut · 880 Kč
 
 Online, nebo osobně v Brně — u stolu i na procházce.
 
