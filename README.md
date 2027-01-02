@@ -34,7 +34,7 @@ Za minutu až dvě je změna na webu. Když ji nevidíš, obnov stránku.
 
 Článek se sám zařadí podle data, nejnovější je nahoře. Na hlavní stránce jsou nadpisy posledních tří, všechny články jsou na stránce Blog. Zveřejní se hned po uložení, i když má v názvu pozdější datum.
 
-**Co se ukáže na stránce Blog:** nadpis a všechno až po první mezinadpis (`## …`). Z něj se stane tlačítko, které rozbalí zbytek článku. Když článek mezinadpis nemá, ukáže se první odstavec a odkaz „Číst celý článek“.
+**Co se ukáže na stránce Blog:** nadpis a všechno až po první mezinadpis (`## …`). Z něj se stane tlačítko, které otevře celý článek. Když článek mezinadpis nemá, ukáže se první odstavec a tlačítko „Číst celý článek“.
 
 **Číslovaný seznam rozdělený mezinadpisem** začne znovu od 1. Aby pokračoval třeba od 6, dej těsně nad jeho první bod řádek `{: start="6"}`.
 
