@@ -1,10 +1,9 @@
-{%- comment -%} Seznam článků. Nadpis a úvod bere přímo z textu článku. {%- endcomment -%}
+{%- comment -%} Seznam článků. Nadpis a úvodní odstavec bere přímo z textu článku; když článek začíná seznamem, ukáže jeho první body. {%- endcomment -%}
 {%- if site.posts.size == 0 -%}
 <p class="ticho">První článek právě připravuju.</p>
 {%- else -%}
-<ul class="clanky">{% for clanek in site.posts limit: pocet %}{% assign t = clanek.content %}{% include upravy.html %}{% assign datum = clanek.date %}
-<li>{% include datum.html %}
-<h3><a href="{{ clanek.url | remove_first: '/' }}">{% if t contains '<h1>' %}{{ t | split: '<h1>' | last | split: '</h1>' | first | strip_html }}{% else %}{{ clanek.title }}{% endif %}</a></h3>
-<p>{{ t | split: '</h1>' | last | split: '<p>' | slice: 1 | first | split: '</p>' | first | strip_html | truncatewords: 32, '…' }}</p></li>{% endfor %}
+<ul class="clanky">{% for clanek in site.posts limit: pocet %}{% assign t = clanek.content %}{% include upravy.html %}
+<li><h3><a href="{{ clanek.url | remove_first: '/' }}">{% if t contains '<h1>' %}{{ t | split: '<h1>' | last | split: '</h1>' | first | strip_html }}{% else %}{{ clanek.title }}{% endif %}</a></h3>
+{% assign uvod = t | split: '</h1>' | last | strip %}{% assign zacatek = uvod | slice: 0, 3 %}{% if zacatek == '<ol' or zacatek == '<ul' %}{% assign uvod = uvod | split: '</ol>' | first | split: '</ul>' | first | replace: '<li>', ' · ' | strip_html | normalize_whitespace | remove_first: '· ' | truncatewords: 32, '…' %}{% else %}{% assign uvod = uvod | split: '<p>' | slice: 1 | first | split: '</p>' | first | strip_html %}{% endif %}{% if uvod != '' %}<p>{{ uvod }}</p>{% endif %}</li>{% endfor %}
 </ul>
 {%- endif -%}

@@ -59,9 +59,8 @@ p.tlacitko,.hero p.tlacitko,.kontakt p.tlacitko{margin-bottom:0;max-width:none;f
 .tlacitko+p,.kontakt .tlacitko+p{margin-top:28px}.tlacitko~p:last-child{margin-bottom:0}
 
 /* Blog */
-.blog{background:var(--mlha)}.blog .in{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(32px,6vw,88px);align-items:start}.blog h1{margin:0 0 28px}
-.clanky{list-style:none;padding:0;margin:0}.clanky li{border-top:1px solid var(--salvej);padding:26px 0 30px}.clanky li:first-child{border-top:0;padding-top:0}.clanky li:last-child{padding-bottom:0}
-.clanky h3{font-size:24px;margin:4px 0 8px}.clanky h3 a{color:var(--kakao);text-decoration:none}.clanky h3 a:hover{color:var(--modr);text-decoration:underline}.clanky p{margin:0}
+.blog{background:var(--mlha)}.blog h1{margin:0 0 28px;text-align:left}
+.clanky{list-style:none;padding:0;margin:44px 0 0;max-width:720px}.clanky li{border-top:1px solid var(--salvej);padding:26px 0 30px}.clanky li:last-child{padding-bottom:0}
+.clanky h3{font-size:24px;margin:0 0 8px;text-wrap:balance}.clanky h3 a{color:var(--kakao);text-decoration:none}.clanky h3 a:hover{color:var(--modr);text-decoration:underline}.clanky p{margin:0}
 time{font-size:16px;color:var(--modr)}.zpet{margin:32px 0 0}.ticho{font-style:italic;font-size:clamp(20px,2.2vw,24px);line-height:1.5;color:var(--modr);margin:0}
 .clanek{padding:clamp(56px,7vw,96px) max(5vw,20px)}.clanek h1{font-size:clamp(34px,5vw,52px);margin-top:10px}.clanek img{border-radius:16px;margin:32px 0}.clanek .honey{margin:0 0 24px}.clanek .zpet{text-align:center;max-width:none}.clanek p.tlacitko{margin:32px 0}
-@media(max-width:760px){.blog .in{grid-template-columns:minmax(0,1fr)}}
