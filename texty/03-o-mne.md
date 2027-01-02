@@ -1,9 +1,6 @@
 ## O mně
+pedagožka · sociální pracovnice · koučka
 
-Silná nezávislá žena. To jsem vždycky chtěla být. Jenže tohle nastavení nevede ke spokojenému životu, vede k přetížení. Je to nastavení, ve kterém přece všechno zvládneš sama, bez pomoci. A v kombinaci s vysokou empatií jsi na nejlepší cestě k vyhoření.
+Když se ohlédnu zpátky, provázení se mnou jde celý život. Na základce i na střední jsem pomáhala spolužákům s učením. Pak jsem byla průvodkyní na horských zájezdech a v sociálních službách jsem provázela rodiny v jejich rodičovství. Dnes ve škole Ježek bez klece pomáhám dětem objevovat jejich silné stránky a v projektu Ženy za volantem ženám získávat sebevědomí, nejen při řízení.
 
-Lehkost ke mně nepřišla sama. Musela jsem k ní vykročit a dovolit si tíhu pustit. Pomohlo mi, že jsem na to nebyla sama.
-
-Celý život mě nejvíc baví učit se a objevovat — napříč obory, ne jen v jednom směru. Díky tomu si do své práce nosím různé pohledy, ne jen jeden naučený rámec.
-
-Jsem pedagog, sociální pracovnice a koučka — a taky žena, která má neustále potřebu poznávat. Nejblíž jsou mi filosofie a psychologie. S mateřstvím k nim přibylo rodičovství a s prací ve škole sebeřízené vzdělávání. Čerpám z vlastní zkušenosti, ze studia i z odborné praxe.
+Baví mě učit se a objevovat, napříč obory. Nejblíž jsou mi filosofie a psychologie, s mateřstvím k nim přibylo rodičovství a s prací ve škole sebeřízené vzdělávání.
