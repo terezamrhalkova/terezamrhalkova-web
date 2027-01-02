@@ -40,9 +40,17 @@ description: "Nemusíš přijít s cílem ani vědět, na co se ptát. A odpově
 <div class="prakt"><div>{{ casti[0] }}</div>{% for cast in casti offset:1 %}<div><p class="tlacitko">{{ cast }}</div>{% endfor %}</div>
 </div></section>
 
+<section class="blog" id="blog"><div class="in">
+<div>{% capture t %}{% include_relative texty/09-blog.md %}{% endcapture %}{% include text.html %}{{ t }}</div>
+<div>{% assign pocet = 3 %}{% include clanky.html %}{% if site.posts.size > 3 %}
+<p class="zpet"><a href="blog.html">Všechny články</a></p>{% endif %}</div>
+</div></section>
+
+{% comment %} SKRYTO: sekce Zdarma s e-bookem. Zobrazí se, když se smaže tento řádek a řádek KONEC SKRYTÉ SEKCE.
 <section class="zdarma" id="zdarma"><div class="in">
 <img src="obalka-chvilka.jpg" width="700" height="1053" alt="Obálka e-booku Chvilka pro sebe, 12 kroků k sobě">
 <div>{% capture t %}{% include_relative texty/09-chvilka-pro-sebe.md %}{% endcapture %}{% include text.html %}{{ t }}</div>
 </div></section>
+KONEC SKRYTÉ SEKCE {% endcomment %}
 
 <section class="kontakt" id="kontakt"><div class="in">{% capture t %}{% include_relative texty/10-kontakt.md %}{% endcapture %}{% include text.html %}{{ t }}</div></section>

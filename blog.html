@@ -1,0 +1,9 @@
+---
+layout: stranka
+title: "Blog · Tereza Mrhálková"
+description: "Články o rodičovství, péči o sebe a hledání toho, co ti dává smysl."
+---
+<section class="blog"><div class="in">
+<div>{% capture t %}{% include_relative texty/09-blog.md %}{% endcapture %}{% include text.html %}{{ t | replace: '<h2>', '<h1>' | replace: '</h2>', '</h1>' }}</div>
+<div>{% assign pocet = 1000 %}{% include clanky.html %}</div>
+</div></section>

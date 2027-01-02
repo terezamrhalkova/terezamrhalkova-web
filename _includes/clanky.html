@@ -1,0 +1,10 @@
+{%- comment -%} Seznam článků. Nadpis a úvod bere přímo z textu článku. {%- endcomment -%}
+{%- if site.posts.size == 0 -%}
+<p class="ticho">První článek právě připravuju.</p>
+{%- else -%}
+<ul class="clanky">{% for clanek in site.posts limit: pocet %}{% assign t = clanek.content %}{% include upravy.html %}{% assign datum = clanek.date %}
+<li>{% include datum.html %}
+<h3><a href="{{ clanek.url | remove_first: '/' }}">{% if t contains '<h1>' %}{{ t | split: '<h1>' | last | split: '</h1>' | first | strip_html }}{% else %}{{ clanek.title }}{% endif %}</a></h3>
+<p>{{ t | split: '</h1>' | last | split: '<p>' | slice: 1 | first | split: '</p>' | first | strip_html | truncatewords: 32, '…' }}</p></li>{% endfor %}
+</ul>
+{%- endif -%}

@@ -1,0 +1,9 @@
+---
+layout: stranka
+---
+<article class="text clanek"><div class="in">
+{% assign datum = page.date %}{% include datum.html %}
+{% assign t = content %}{% include upravy.html %}{{ t }}
+<div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+<p class="zpet"><a href="../blog.html">Všechny články</a></p>
+</div></article>

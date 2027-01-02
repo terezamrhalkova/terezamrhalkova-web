@@ -1,0 +1,4 @@
+{%- comment -%} České datum článku, např. 2. ledna 2027. {%- endcomment -%}
+{%- assign mesice = "ledna,února,března,dubna,května,června,července,srpna,září,října,listopadu,prosince" | split: "," -%}
+{%- assign m = datum | date: "%-m" | minus: 1 -%}
+<time datetime="{{ datum | date: "%Y-%m-%d" }}">{{ datum | date: "%-d" }}.&nbsp;{{ mesice[m] }} {{ datum | date: "%Y" }}</time>
