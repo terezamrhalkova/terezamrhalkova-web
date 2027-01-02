@@ -27,12 +27,16 @@ Za minutu až dvě je změna na webu. Když ji nevidíš, obnov stránku.
 
 ## Jak přidat článek na blog
 
-1. Otevři **[nový článek](https://github.com/terezamrhalkova/terezamrhalkova-web/new/main?filename=_posts/2027-01-31-nazev-clanku.md&value=---%0A---%0A%23%20Nadpis%20%C4%8Dl%C3%A1nku%0A%0A%C3%9Avodn%C3%AD%20odstavec.%20Uk%C3%A1%C5%BEe%20se%20i%20na%20hlavn%C3%AD%20str%C3%A1nce%20pod%20nadpisem.%0A%0A%23%23%20Mezinadpis%0A%0ADal%C5%A1%C3%AD%20text%20%C4%8Dl%C3%A1nku.%0A)**. Otevře se stránka s předvyplněnou kostrou.
+1. Otevři **[nový článek](https://github.com/terezamrhalkova/terezamrhalkova-web/new/main?filename=_posts/2027-01-31-nazev-clanku.md&value=---%0A---%0A%23%20Nadpis%20%C4%8Dl%C3%A1nku%0A%0A%C3%9Avod%20%C4%8Dl%C3%A1nku.%20Uk%C3%A1%C5%BEe%20se%20i%20na%20hlavn%C3%AD%20str%C3%A1nce%20pod%20nadpisem.%0A%0A%23%23%20Mezinadpis%0A%0AZbytek%20%C4%8Dl%C3%A1nku.%0A)**. Otevře se stránka s předvyplněnou kostrou.
 2. Nahoře přepiš název souboru: nejdřív datum, pak krátký název bez háčků, čárek a mezer. Třeba `2027-01-31-jak-nastavovat-hranice.md`. Název se objeví v adrese článku.
 3. Přepiš nadpis a text. Dva řádky s pomlčkami úplně nahoře nech být.
 4. Klikni na zelené **Commit changes…** a v okně ještě jednou na **Commit changes**.
 
 Článek se sám zařadí podle data, nejnovější je nahoře. Na hlavní stránce jsou poslední tři, ostatní najdeš pod odkazem Všechny články. Zveřejní se hned po uložení, i když má v názvu pozdější datum.
+
+**Co se ukáže na hlavní stránce:** nadpis a všechno až po první mezinadpis (`## …`). Ten je klikací a rozbalí zbytek článku. Když článek mezinadpis nemá, ukáže se první odstavec a odkaz „Číst celý článek“.
+
+**Číslovaný seznam rozdělený mezinadpisem** začne znovu od 1. Aby pokračoval třeba od 6, dej těsně nad jeho první bod řádek `{: start="6"}`.
 
 Hotový článek upravíš nebo smažeš ve [složce _posts](https://github.com/terezamrhalkova/terezamrhalkova-web/tree/main/_posts) (objeví se s prvním článkem).
 
@@ -43,11 +47,11 @@ Kdyby se kostra nepředvyplnila, zkopíruj si ji odsud:
 ---
 # Nadpis článku
 
-Úvodní odstavec. Ukáže se i na hlavní stránce pod nadpisem.
+Úvod článku. Ukáže se i na hlavní stránce pod nadpisem.
 
 ## Mezinadpis
 
-Další text článku.
+Zbytek článku.
 ```
 
 ## Značky v textu

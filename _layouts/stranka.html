@@ -4,7 +4,7 @@
 {%- assign og_titulek = "Tereza Mrhálková · koučink" -%}{%- assign og_popis = "Tady je čas i místo na to, co v tobě čeká." -%}{%- assign og_adresa = "" -%}
 {%- if page.collection == 'posts' -%}
 {%- assign koren = '../' -%}
-{%- assign og_titulek = content | split: '<h1>' | last | split: '</h1>' | first | strip_html | strip | replace: '"', '&quot;' -%}
+{%- assign og_titulek = content | split: '<h1>' | slice: 1 | first | split: '</h1>' | first | strip_html | strip | replace: '"', '&quot;' -%}
 {%- unless content contains '<h1>' -%}{%- assign og_titulek = page.title -%}{%- endunless -%}
 {%- assign titulek = og_titulek | append: " · Tereza Mrhálková" -%}
 {%- assign popis = content | split: '</h1>' | last | split: '<p>' | slice: 1 | first | split: '</p>' | first | strip_html | strip_newlines | truncatewords: 30, '…' | replace: '"', '&quot;' -%}

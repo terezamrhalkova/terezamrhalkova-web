@@ -1,9 +1,23 @@
-{%- comment -%} Seznam článků. Nadpis a úvodní odstavec bere přímo z textu článku; když článek začíná seznamem, ukáže jeho první body. {%- endcomment -%}
+{%- comment -%}
+Seznam článků. Ukáže začátek článku až po první mezinadpis. Mezinadpis je klikací a rozbalí zbytek přímo na stránce.
+Článek bez mezinadpisu ukáže první odstavec a odkaz na celý článek.
+{%- endcomment -%}
 {%- if site.posts.size == 0 -%}
 <p class="ticho">První článek právě připravuju.</p>
 {%- else -%}
 <ul class="clanky">{% for clanek in site.posts limit: pocet %}{% assign t = clanek.content %}{% include upravy.html %}
-<li><h3><a href="{{ clanek.url | remove_first: '/' }}">{% if t contains '<h1>' %}{{ t | split: '<h1>' | last | split: '</h1>' | first | strip_html }}{% else %}{{ clanek.title }}{% endif %}</a></h3>
-{% assign uvod = t | split: '</h1>' | last | strip %}{% assign zacatek = uvod | slice: 0, 3 %}{% if zacatek == '<ol' or zacatek == '<ul' %}{% assign uvod = uvod | split: '</ol>' | first | split: '</ul>' | first | replace: '<li>', ' · ' | strip_html | normalize_whitespace | remove_first: '· ' | truncatewords: 32, '…' %}{% else %}{% assign uvod = uvod | split: '<p>' | slice: 1 | first | split: '</p>' | first | strip_html %}{% endif %}{% if uvod != '' %}<p>{{ uvod }}</p>{% endif %}</li>{% endfor %}
+{%- assign adresa = clanek.url | remove_first: '/' -%}
+{%- comment -%} Odkazy v článku počítají se složkou blog, tady jsme o úroveň výš. {%- endcomment -%}
+{%- assign t = t | replace: 'href="../', 'href="./' | replace: 'src="../', 'src="./' -%}
+{%- for jiny in site.posts -%}{%- assign a = jiny.url | remove_first: '/blog/' -%}{%- assign z = 'href="' | append: a -%}{%- assign na = 'href="blog/' | append: a -%}{%- assign t = t | replace: z, na -%}{%- endfor -%}
+{%- assign nadpis = clanek.title -%}{%- assign telo = t -%}
+{%- if t contains '<h1>' -%}{%- assign nadpis = t | split: '<h1>' | slice: 1 | first | split: '</h1>' | first -%}{%- assign h = '<h1>' | append: nadpis | append: '</h1>' -%}{%- assign telo = t | remove_first: h -%}{%- endif -%}
+{%- assign casti = telo | split: '<h2>' %}
+<li><h3><a href="{{ adresa }}">{{ nadpis | strip_html }}</a></h3>
+{% if casti.size > 1 %}{{ casti[0] }}
+<details><summary>{{ casti[1] | split: '</h2>' | first | strip_html }}</summary>
+{{ casti[1] | split: '</h2>' | slice: 1 | first }}{% for cast in casti offset: 2 %}<h4>{{ cast | replace: '</h2>', '</h4>' }}{% endfor %}
+</details>{% else %}{% assign uvod = telo | split: '<p>' | slice: 1 | first | split: '</p>' | first | strip_html %}{% if uvod != '' %}<p>{{ uvod }}</p>{% endif %}
+<p><a href="{{ adresa }}">Číst celý článek</a></p>{% endif %}</li>{% endfor %}
 </ul>
 {%- endif -%}
