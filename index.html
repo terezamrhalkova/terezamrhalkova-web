@@ -42,8 +42,8 @@ description: "Nemusíš přijít s cílem ani vědět, na co se ptát. A odpově
 
 <section class="blog" id="blog"><div class="in">
 <div>{% capture t %}{% include_relative texty/09-blog.md %}{% endcapture %}{% include text.html %}{{ t }}</div>
-<div>{% assign pocet = 3 %}{% include clanky.html %}{% if site.posts.size > 3 %}
-<p class="zpet"><a href="blog.html">Všechny články</a></p>{% endif %}</div>
+<div>{% assign pocet = 3 %}{% assign strucne = true %}{% include clanky.html %}{% if site.posts.size > 0 %}
+<p class="tlacitko"><a class="btn" href="blog.html">Číst blog</a></p>{% endif %}</div>
 </div></section>
 
 {% comment %} SKRYTO: sekce Zdarma s e-bookem. Zobrazí se, když se smaže tento řádek a řádek KONEC SKRYTÉ SEKCE.

@@ -1,11 +1,12 @@
 {%- comment -%}
 Seznam článků. Ukáže začátek článku až po první mezinadpis. Mezinadpis je klikací a rozbalí zbytek přímo na stránce.
 Článek bez mezinadpisu ukáže první odstavec a odkaz na celý článek.
+strucne = jen nadpisy, používá hlavní stránka.
 {%- endcomment -%}
 {%- if site.posts.size == 0 -%}
 <p class="ticho">První článek právě připravuju.</p>
 {%- else -%}
-<ul class="clanky">{% for clanek in site.posts limit: pocet %}{% assign t = clanek.content %}{% include upravy.html %}
+<ul class="clanky{% if strucne %} strucne{% endif %}">{% for clanek in site.posts limit: pocet %}{% assign t = clanek.content %}{% include upravy.html %}
 {%- assign adresa = clanek.url | remove_first: '/' -%}
 {%- comment -%} Odkazy v článku počítají se složkou blog, tady jsme o úroveň výš. {%- endcomment -%}
 {%- assign t = t | replace: 'href="../', 'href="./' | replace: 'src="../', 'src="./' -%}
@@ -14,7 +15,7 @@ Seznam článků. Ukáže začátek článku až po první mezinadpis. Mezinadpi
 {%- if t contains '<h1>' -%}{%- assign nadpis = t | split: '<h1>' | slice: 1 | first | split: '</h1>' | first -%}{%- assign h = '<h1>' | append: nadpis | append: '</h1>' -%}{%- assign telo = t | remove_first: h -%}{%- endif -%}
 {%- assign casti = telo | split: '<h2>' %}
 <li><h3><a href="{{ adresa }}">{{ nadpis | strip_html }}</a></h3>
-{% if casti.size > 1 %}{{ casti[0] }}
+{% if strucne %}{% elsif casti.size > 1 %}{{ casti[0] }}
 <details><summary>{{ casti[1] | split: '</h2>' | first | strip_html }}</summary>
 {{ casti[1] | split: '</h2>' | slice: 1 | first }}{% for cast in casti offset: 2 %}<h4>{{ cast | replace: '</h2>', '</h4>' }}{% endfor %}
 </details>{% else %}{% assign uvod = telo | split: '<p>' | slice: 1 | first | split: '</p>' | first | strip_html %}{% if uvod != '' %}<p>{{ uvod }}</p>{% endif %}
